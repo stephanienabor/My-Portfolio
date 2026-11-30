@@ -146,3 +146,25 @@ h2 span {
 .dark {
     background: var(--dark);
 }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px 20px;
+    border: 1px solid #49202e;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: var(--light-red);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--gray);
+}
