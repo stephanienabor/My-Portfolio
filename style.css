@@ -195,3 +195,22 @@ h2 span {
     border-radius: 8px;
     border: 2px solid #49202e;
 }
+
+.contact p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    background: #0b090b;
+    text-align: center;
+    color: var(--gray);
+}
+
+footer a {
+    color: var(--light-red);
+    text-decoration: none;
+}
