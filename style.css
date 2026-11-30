@@ -111,3 +111,38 @@ h2 span {
     border-radius: 50%;
     border: 5px solid var(--red);
 }
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    color: var(--gray);
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+.dark {
+    background: var(--dark);
+}
