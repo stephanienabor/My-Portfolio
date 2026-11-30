@@ -56,3 +56,58 @@ header {
     color: var(--white);
     text-decoration: none;
 }
+
+.nav-links a:hover {
+    color: var(--light-red);
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 85vh;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background: linear-gradient(120deg, #100d10, #29131e);
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: var(--light-red);
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+h1 span,
+h2 span {
+    color: var(--light-red);
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.profile img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--red);
+}
