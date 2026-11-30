@@ -214,3 +214,27 @@ footer a {
     color: var(--light-red);
     text-decoration: none;
 }
+
+.card,
+.gallery img,
+.btn,
+.logo,
+.nav-links a {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--light-red);
+    box-shadow: 0 8px 25px #c02b4b30;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+    border-color: var(--light-red);
+}
+
+.btn:hover {
+    background: var(--light-red);
+    transform: translateY(-3px);
+}
